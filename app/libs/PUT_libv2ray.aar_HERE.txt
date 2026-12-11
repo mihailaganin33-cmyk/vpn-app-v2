@@ -1,0 +1,1 @@
+Сюда кладётся libv2ray.aar (ядро Xray). См. README.md
